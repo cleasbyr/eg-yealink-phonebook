@@ -1,440 +1,548 @@
-<?xml version='1.0' encoding='utf-8'?>
 <YealinkIPPhoneBook>
-    <Title>Company Directory</Title>
-    <DirectoryEntry>
-        <Name>Acclaim Taxi</Name>
-        <Telephone>07703745234</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Ace Fixings</Name>
-        <Telephone>01768890225</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Allan Stobart</Name>
-        <Telephone>01697476575</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Arco</Name>
-        <Telephone>01228591100</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Arnold Clark - Ford</Name>
-        <Telephone>01228517917</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Arnold Clark- Carlisle</Name>
-        <Telephone>08433572178</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Arnold Clark- Dumfries</Name>
-        <Telephone>01387711582</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Arthur Brown</Name>
-        <Telephone>07958108692</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Autotech</Name>
-        <Telephone>07951755786</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Bill Moore</Name>
-        <Telephone>01524854692</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Body Repairs</Name>
-        <Telephone>01768864967</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Border Hyundai</Name>
-        <Telephone>01228882080</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Borderway Finance</Name>
-        <Telephone>01228595939</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Borderway Finance-Mike</Name>
-        <Telephone>07711188826</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Brian Hall</Name>
-        <Telephone>01768361277</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Ciceley- Carlisle</Name>
-        <Telephone>01228512854</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>CLM</Name>
-        <Telephone>01908210100</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Courtfield Garage</Name>
-        <Telephone>01768354000</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Cumbria Comms</Name>
-        <Telephone>01768361416</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Cumbria Safe &amp; Locks</Name>
-        <Telephone>07790613320</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Cumbria Tail Lifts</Name>
-        <Telephone>07776044592</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>D &amp; H Autocare</Name>
-        <Telephone>01768891891</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>D A Autoparts - cars</Name>
-        <Telephone>01387262888</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>D A Autoparts - parts</Name>
-        <Telephone>01387264813</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>David Hayton</Name>
-        <Telephone>01768890868</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>David Tinkler</Name>
-        <Telephone>07914539021</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Dingbro - Cars</Name>
-        <Telephone>01228584888</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Dingbro - Trucks</Name>
-        <Telephone>01228584777</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Dobies VX</Name>
-        <Telephone>01228529401</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Doctors</Name>
-        <Telephone>01768361232</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Driveline - Morecambe</Name>
-        <Telephone>01524382262</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Driveline - Penrith</Name>
-        <Telephone>01768210111</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>DTec Computers</Name>
-        <Telephone>01768895600</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Eden View Garage</Name>
-        <Telephone>01768352020</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>EK Motors</Name>
-        <Telephone>01768720910</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Excell Body Repairs</Name>
-        <Telephone>01768354143</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Gaynham Sols</Name>
-        <Telephone>01768351422</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Glenrental</Name>
-        <Telephone>01228541156</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Hadwin - Audi</Name>
-        <Telephone>01539535522</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Hadwin - L/Rover</Name>
-        <Telephone>01539441317</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Hadwin VW</Name>
-        <Telephone>01539535989</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Hardy's Tyres</Name>
-        <Telephone>01768428241</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Heavy Duty Designs</Name>
-        <Telephone>01883620351</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Jackie Murphy</Name>
-        <Telephone>07554427326</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>John Beaty</Name>
-        <Telephone>01768891828</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Johnston Bulman</Name>
-        <Telephone>01228534131</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Johnstons Garage</Name>
-        <Telephone>01768371246</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Ken Jackson</Name>
-        <Telephone>07932154427</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Kentdale</Name>
-        <Telephone>01539814444</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Keswick Motors-Donald</Name>
-        <Telephone>01768772064</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Kings Arms</Name>
-        <Telephone>01768362944</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Lloyd Volvo-Carlisle</Name>
-        <Telephone>01228515000</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Lloyds L/R Saab</Name>
-        <Telephone>01228599000</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>lmex</Name>
-        <Telephone>08456050404</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Lookers</Name>
-        <Telephone>01228525555</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>LookersVW</Name>
-        <Telephone>01228517400</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Marsh Insurance</Name>
-        <Telephone>01768863637</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>McKenzies</Name>
-        <Telephone>01228528218</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>MercBenz Cars Carlisle</Name>
-        <Telephone>01228541111</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Milners</Name>
-        <Telephone>01629734411</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Motus - Carlisle</Name>
-        <Telephone>01228539394</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Motus - Penrith</Name>
-        <Telephone>01768892938</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>MTP Media</Name>
-        <Telephone>01539740937</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>N.E. Truck &amp; Van</Name>
-        <Telephone>01228404400</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>NAPA</Name>
-        <Telephone>01768891199</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Opposites</Name>
-        <Telephone>01900822080</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Overs David</Name>
-        <Telephone>07785528665</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Overs Dawn</Name>
-        <Telephone>07900081052</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Overs Ian</Name>
-        <Telephone>07743479586</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Overs Jack</Name>
-        <Telephone>07780526909</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Overs Janet</Name>
-        <Telephone>07759183048</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Overs Kevin</Name>
-        <Telephone>07768858515</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Parts Plus</Name>
-        <Telephone>01228588866</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Penrith VW</Name>
-        <Telephone>01768210110</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Pete Richardson</Name>
-        <Telephone>07496520032</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Police -  Cumbria</Name>
-        <Telephone>101</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Apex</Name>
-        <Telephone>02031956757</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Field View Electrical</Name>
-        <Telephone>01768480754</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Jacksons Recovery</Name>
-        <Telephone>01697371312</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>DPW Bodyworks</Name>
-        <Telephone>07720294939</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Sam Scotts</Name>
-        <Telephone>01768866961</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Motus - Ben</Name>
-        <Telephone>07500457091</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Steven Burne - Mobile</Name>
-        <Telephone>07879423732</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Rob Bone</Name>
-        <Telephone>01768869303</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Rob Bone - Mobile</Name>
-        <Telephone>07894414516</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>RM Pumps</Name>
-        <Telephone>01768892444</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Spenders Power Washers</Name>
-        <Telephone>07711762910</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>WCF</Name>
-        <Telephone>01524733669</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Center Parcs - Jenny</Name>
-        <Telephone>01768893308</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Center Parcs - Laundry 1</Name>
-        <Telephone>01768893247</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Center Parcs - Laundry 2</Name>
-        <Telephone>01768893263</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Center Parcs - Stores</Name>
-        <Telephone>01768893114</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Center Parcs - Security</Name>
-        <Telephone>01768893023</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Center Parcs - Helpdesk</Name>
-        <Telephone>01768893165</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>PQS</Name>
-        <Telephone>01444237715</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>RED</Name>
-        <Telephone>01926422383</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Saint &amp; Co - Accountant</Name>
-        <Telephone>01768865189</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>SCRAP - Chris Sowerby</Name>
-        <Telephone>07976442781</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Smart Windscreens</Name>
-        <Telephone>07833084510</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Stan Palmer</Name>
-        <Telephone>01228525051</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Steven Burne</Name>
-        <Telephone>01768881388</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Telford - Citroen</Name>
-        <Telephone>01228635204</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Thomas Grahams</Name>
-        <Telephone>01228554364</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Thwaites Services</Name>
-        <Telephone>01931714354</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>TPS Carlisle</Name>
-        <Telephone>01228672966</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Trade Windscreens</Name>
-        <Telephone>01228810018</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>TW Relph</Name>
-        <Telephone>01768864308</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>VRS</Name>
-        <Telephone>01494678949</Telephone>
-    </DirectoryEntry>
-    <DirectoryEntry>
-        <Name>Waltons</Name>
-        <Telephone>01768864555</Telephone>
-    </DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Acclaim Taxi</Name>
+<Telephone>07703745234</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Ace Fixings</Name>
+<Telephone>01768890225</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Allan Stobart</Name>
+<Telephone>01697476575</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Arco</Name>
+<Telephone>01228591100</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Arnold Clark - Ford</Name>
+<Telephone>01228517917</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Arnold Clark- Carlisle</Name>
+<Telephone>08433572178</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Arnold Clark- Dumfries</Name>
+<Telephone>01387711582</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Arthur Brown</Name>
+<Telephone>07958108692</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Autotech</Name>
+<Telephone>07951755786</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Bill Moore</Name>
+<Telephone>01524854692</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Body Repairs</Name>
+<Telephone>01768864967</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Border Hyundai</Name>
+<Telephone>01228882080</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Borderway Finance</Name>
+<Telephone>01228595939</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Borderway Finance-Mike</Name>
+<Telephone>07711188826</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Brian Hall</Name>
+<Telephone>01768361277</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Ciceley- Carlisle</Name>
+<Telephone>01228512854</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>CLM</Name>
+<Telephone>01908210100</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Courtfield Garage</Name>
+<Telephone>01768354000</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Cumbria Comms</Name>
+<Telephone>01768361416</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Cumbria Safe & Locks</Name>
+<Telephone>07790613320</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Cumbria Tail Lifts</Name>
+<Telephone>07776044592</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>D & H Autocare</Name>
+<Telephone>01768891891</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>D A Autoparts - cars</Name>
+<Telephone>01387262888</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>D A Autoparts - parts</Name>
+<Telephone>01387264813</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>David Hayton</Name>
+<Telephone>01768890868</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>David Tinkler</Name>
+<Telephone>07914539021</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Dingbro - Cars</Name>
+<Telephone>01228584888</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Dingbro - Trucks</Name>
+<Telephone>01228584777</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Dobies VX</Name>
+<Telephone>01228529401</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Doctors</Name>
+<Telephone>01768361232</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Driveline - Morecambe</Name>
+<Telephone>01524382262</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Driveline - Penrith</Name>
+<Telephone>01768210111</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>DTec Computers</Name>
+<Telephone>01768895600</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Eden View Garage</Name>
+<Telephone>01768352020</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>EK Motors</Name>
+<Telephone>01768720910</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Excell Body Repairs</Name>
+<Telephone>01768354143</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Gaynham Sols</Name>
+<Telephone>01768351422</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Glenrental</Name>
+<Telephone>01228541156</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Hadwin - Audi</Name>
+<Telephone>01539535522</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Hadwin - L/Rover</Name>
+<Telephone>01539441317</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Hadwin VW</Name>
+<Telephone>01539535989</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Hardy's Tyres</Name>
+<Telephone>01768428241</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Heavy Duty Designs</Name>
+<Telephone>01883620351</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Jackie Murphy</Name>
+<Telephone>07554427326</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>John Beaty</Name>
+<Telephone>01768891828</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Johnston Bulman</Name>
+<Telephone>01228534131</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Johnstons Garage</Name>
+<Telephone>01768371246</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Ken Jackson</Name>
+<Telephone>07932154427</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Kentdale</Name>
+<Telephone>01539814444</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Keswick Motors-Donald</Name>
+<Telephone>01768772064</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Kings Arms</Name>
+<Telephone>01768362944</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Lloyd Volvo-Carlisle</Name>
+<Telephone>01228515000</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Lloyds L/R Saab</Name>
+<Telephone>01228599000</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>lmex</Name>
+<Telephone>08456050404</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Lookers</Name>
+<Telephone>01228525555</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>LookersVW</Name>
+<Telephone>01228517400</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Marsh Insurance</Name>
+<Telephone>01768863637</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>McKenzies</Name>
+<Telephone>01228528218</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>MercBenz Cars Carlisle</Name>
+<Telephone>01228541111</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Milners</Name>
+<Telephone>01629734411</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Motus - Carlisle</Name>
+<Telephone>01228539394</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Motus - Penrith</Name>
+<Telephone>01768892938</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>MTP Media</Name>
+<Telephone>01539740937</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>N.E. Truck & Van</Name>
+<Telephone>01228404400</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>NAPA</Name>
+<Telephone>01768891199</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Opposites</Name>
+<Telephone>01900822080</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Overs David</Name>
+<Telephone>07785528665</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Overs Dawn</Name>
+<Telephone>07900081052</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Overs Ian</Name>
+<Telephone>07743479586</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Overs Jack</Name>
+<Telephone>07780526909</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Overs Janet</Name>
+<Telephone>07759183048</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Overs Kevin</Name>
+<Telephone>07768858515</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Parts Plus</Name>
+<Telephone>01228588866</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Penrith VW</Name>
+<Telephone>01768210110</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Pete Richardson</Name>
+<Telephone>07496520032</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Police - Cumbria</Name>
+<Telephone>101</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Apex</Name>
+<Telephone>02031956757</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Field View Electrical</Name>
+<Telephone>01768480754</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Jacksons Recovery</Name>
+<Telephone>01697371312</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>DPW Bodyworks</Name>
+<Telephone>07720294939</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Sam Scotts</Name>
+<Telephone>01768866961</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Motus - Ben</Name>
+<Telephone>07500457091</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Steven Burne - Mobile</Name>
+<Telephone>07879423732</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Rob Bone</Name>
+<Telephone>01768869303</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Rob Bone - Mobile</Name>
+<Telephone>07894414516</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>RM Pumps</Name>
+<Telephone>01768892444</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Spenders Power Washers</Name>
+<Telephone>07711762910</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>WCF</Name>
+<Telephone>01524733669</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Center Parcs - Jenny</Name>
+<Telephone>01768893308</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Center Parcs - Laundry 1</Name>
+<Telephone>01768893247</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Center Parcs - Laundry 2</Name>
+<Telephone>01768893263</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Center Parcs - Stores</Name>
+<Telephone>01768893114</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Center Parcs - Security</Name>
+<Telephone>01768893023</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Center Parcs - Helpdesk</Name>
+<Telephone>01768893165</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>PQS</Name>
+<Telephone>01444237715</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>RED</Name>
+<Telephone>01926422383</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Saint & Co - Accountant</Name>
+<Telephone>01768865189</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>SCRAP - Chris Sowerby</Name>
+<Telephone>07976442781</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Smart Windscreens</Name>
+<Telephone>07833084510</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Stan Palmer</Name>
+<Telephone>01228525051</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Steven Burne</Name>
+<Telephone>01768881388</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Telford - Citroen</Name>
+<Telephone>01228635204</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Thomas Grahams</Name>
+<Telephone>01228554364</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Thwaites Services</Name>
+<Telephone>01931714354</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>TPS Carlisle</Name>
+<Telephone>01228672966</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Trade Windscreens</Name>
+<Telephone>01228810018</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>TW Relph</Name>
+<Telephone>01768864308</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>VRS</Name>
+<Telephone>01494678949</Telephone>
+</DirectoryEntry>
+
+<DirectoryEntry>
+<Name>Waltons</Name>
+<Telephone>01768864555</Telephone>
+</DirectoryEntry>
+
 </YealinkIPPhoneBook>
